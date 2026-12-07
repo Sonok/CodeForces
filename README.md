@@ -1,6 +1,6 @@
 # Codeforces Practice Repository
 
-**Current Rating:** 1110 (after Round 1108, 2026-07-12)
+**Current Rating:** 1108 (after Round 1138, 2026-11-27)
 **Contests Completed:** 11
 **Problems Solved:** 123 / 200 goal (2026-11-26)
 
@@ -42,6 +42,7 @@ The goal right now is building instincts and solving faster under pressure.
 
 | # | Contest | Date | Rank | Solved | Change | Rating |
 |---|---|---|---|---|---|---|
+| 12 | Codeforces Round 1138 (Div. 3) | 2026-11-27 | ? | ? | -2 | 1108 |
 | 11 | Codeforces Round 1108 (Div. 2) | 2026-07-12 | 9291 | 2 | -45 | 1110 |
 | 10 | Codeforces Round 1096 (Div. 3) | 2026-04-30 | 3977 | 4 | +41 | 1155 |
 | 9 | Educational Codeforces Round 189 (Rated for Div. 2) | 2026-04-21 | 8355 | 2 | -41 | 1114 |
