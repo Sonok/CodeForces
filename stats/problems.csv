@@ -1,0 +1,37 @@
+date,id,name,rating,skill,help,solved,count_after,time,result
+2026-09-30,1921D,Very Different Array,1200,greedy,hints,1,90,60+ min,solved with hints
+2026-10-01,1921C,Sending Messages,1000,greedy,hints,1,91,50+ min,accepted with hints
+2026-10-09,1996C,Sort,1300,prefix_sums,hints,1,92,~75 min,accepted with hints
+2026-10-10,1931D,Divisible Pairs,1200,number_theory,alone,1,93,not recorded,accepted
+2026-10-11,1945C,Left and Right Houses,1200,prefix_sums,alone,1,94,not recorded,"accepted, idea found alone"
+2026-10-12,1948C,Arrow Path,1200,graphs,hints,1,95,not recorded,accepted with vague hints
+2026-10-12,2008D,Sakurako's Hobby,1100,dsu,hints,1,96,not recorded,accepted with hints
+2026-10-14,1971E,Find the Car,1100,binary_search,alone,1,97,not recorded,"accepted, idea found alone"
+2026-10-14,1932C,LR-remainders,1200,number_theory,hints,1,98,not recorded,accepted with hints
+2026-10-14,1991B,AND Reconstruction,1100,bitmasks,hints,1,99,not recorded,accepted with hints
+2026-10-16,2036C,Anya and 1100,1100,strings,hints,1,100,40-50 min,accepted with a hint
+2026-10-18,2037C,Superultra's Favorite Permutation,1100,constructive,alone,1,101,not recorded,"accepted, idea found alone"
+2026-10-19,2000D,Right Left Wrong,1300,two_pointers,alone,1,102,35 min,"accepted, statement hint only"
+2026-11-13,1955C,Inhabitant of the Deep Sea,1300,greedy,hints,1,103,~87 min,accepted with 4 hints
+2026-11-14,1987C,Basil's Garden,1200,dp,hints,1,104,~1 hour,accepted with several hints
+2026-11-14,2022B,Kar Salesman,1300,greedy,saw,1,105,~45 min,accepted after seeing the solution
+2026-11-14,2009E,Klee's SUPER DUPER LARGE Array!!!,1400,binary_search,alone,1,106,~73 min,"accepted, idea alone, bugs with hints"
+2026-11-15,1982C,Boring Day,1200,two_pointers,alone,1,107,~37 min,"accepted, idea alone, bug with vague hints"
+2026-11-15,1976B,Increase/Decrease/Copy,1200,greedy,alone,1,108,not recorded (under ~75 min),"accepted, idea found alone, no hints"
+2026-11-15,1999E,Triple Operations,1300,number_theory,alone,1,109,~55 min,"accepted, idea alone, 1 WA, hints on a float bug"
+2026-11-16,2033D,Kousuke's Assignment,1300,prefix_sums,alone,1,110,38 min,"accepted, idea found alone, no hints"
+2026-11-17,2014D,Robert Hood and Mrs Hood,1400,prefix_sums,hints,1,111,not recorded,accepted with many hints
+2026-11-17,1974C,Beautiful Triple Pairs,1400,number_theory,hints,1,112,not recorded,"accepted with 5 small hints, first submit"
+2026-11-18,1985E,Secret Box,1200,number_theory,alone,1,113,not recorded,"accepted, idea found alone, nudges on 3 slips"
+2026-11-18,2025C,New Game,1300,two_pointers,alone,1,114,not recorded,"accepted, idea found alone, 1 tiny hint"
+2026-11-19,1989C,Two Movies,1400,greedy,hints,1,115,60+ min,accepted with 4 hints
+2026-11-19,2009D,Satyam and Counting,1400,number_theory,alone,1,116,not recorded,"accepted, idea found alone, no idea hints (1 WA from submitting the wrong file)"
+2026-11-20,1975C,Chamo and Mocha's Array,1200,greedy,hints,1,117,not recorded,accepted with 4 hints
+2026-11-20,1984C1,Magnitude (Easy Version),1300,dp,alone,1,118,~33 min,"accepted, fully solo, no hints"
+2026-11-21,2050C,Uninteresting Number,1200,number_theory,alone,1,119,not recorded,accepted
+2026-11-23,2005B2,The Strict Teacher (Hard Version),1200,binary_search,alone,1,120,not recorded,"accepted, idea found alone, 3 vague hints on slips"
+2026-11-23,1945D,Seraphim the Owl,1300,dp,hints,1,121,not recorded,"accepted, dp found alone, 1 hint for the speed-up"
+2026-11-25,2033C,Sakurako's Field Trip,1400,greedy,saw,0,121,not recorded (two days),"not solved, retired after many hints and the full solution; not submitted"
+2026-11-25,2035C,Alya and Permutation,1400,constructive,hints,1,122,not recorded,"accepted, general case found alone, about 5 nudges on the edge cases"
+2026-11-26,2033E,"Sakurako, Kosuke, and the Permutation",1400,graphs,hints,1,123,not recorded,"accepted, 3 small hints on the idea, 2 nudges on C++ slips"
+2026-12-07,2032C,Trinity,1400,two_pointers,hints,1,124,not recorded,"accepted, 2 hints on the idea"

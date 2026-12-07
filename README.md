@@ -1,10 +1,10 @@
 # Codeforces Practice Repository
 
 **Current Rating:** 1108 (after Round 1138, 2026-11-27)
-**Contests Completed:** 11
-**Problems Solved:** 123 / 200 goal (2026-11-26)
+**Contests Completed:** 12
+**Problems Solved:** 124 / 200 goal (2026-12-07)
 
-So far I’ve competed in 11 rated rounds, mostly **Div 2**, with a few Div 3 and one Div 4. At this level, rating does not move much unless you consistently solve **A–C**, so the focus right now is speed, pattern recognition, and execution.
+So far I’ve competed in 12 rated rounds, mostly **Div 2**, with a few Div 3 and one Div 4. At this level, rating does not move much unless you consistently solve **A–C**, so the focus right now is speed, pattern recognition, and execution.
 
 I’m treating competitive programming like a real class:
 
@@ -14,6 +14,25 @@ I’m treating competitive programming like a real class:
 * Internalize patterns through repetition
 
 Progress is not linear. Consistency compounds.
+
+---
+
+## Progress in charts
+
+![Solutions written over time and per month](stats/progress.png)
+
+![Problems by skill and by problem rating, split by how much help the idea needed](stats/skills.png)
+
+![Contest rating after each rated round](stats/rating.png)
+
+What the charts say (2026-12-07):
+
+* **Volume:** 131 solution files in a year. January, February and November were the big months; August and September were the break.
+* **Strong:** number theory (idea alone on 5 of 7), binary search (3 of 3), two pointers (3 of 4).
+* **Weak:** greedy (idea alone on 1 of 8, and both problems where I saw the solution), dp (1 of 3), graphs (0 of 2).
+* **Level:** the idea comes alone on more than half of 1200s and 1300s, and on 2 of 9 at 1400.
+
+The charts are drawn by `python3 stats/make_charts.py` from the csv files in `stats/`.
 
 ---
 
