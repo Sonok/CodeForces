@@ -1,7 +1,7 @@
 # 1000 -> 1400
 
 Goal: 1400 by 2026-12-31. Rating at restart (2026-09-30): ~1150.
-Problem count goal: 200 solved on Codeforces (per profile, not file count). **Progress: 123 / 200** as of 2026-11-26.
+Problem count goal: 200 solved on Codeforces (per profile, not file count). **Progress: 124 / 200** as of 2026-12-07.
 `../0-1000/` is the archive. It got me to 1000+, it stays jumbled, we don't look at it.
 
 ## How this works
@@ -21,7 +21,7 @@ standards, so they don't count. Ratings listed are approximate.
 
 Rough rating per skill, updated after every solve. "Solo" means the idea was found without hints.
 Rows with three or more problems are fair estimates; the rest are a first guess, not a verdict.
-Overall rating 1110 after 11 contests (last rated round 2026-07-12; peak 1155).
+Overall rating 1108 after 12 contests (last rated round 2026-11-27; peak 1155).
 
 | Skill | Solved | Est. | Confidence | Evidence |
 |---|---|---|---|---|
@@ -32,7 +32,7 @@ Overall rating 1110 after 11 contests (last rated round 2026-07-12; peak 1155).
 | [graphs](graphs/) | 2 | ~1200 | low | 1200 BFS with vague hints; 1400 permutation-cycle problem where the cost formula came alone after two nudges (draw the cycle, try one swap), code written alone |
 | [dsu](dsu/) | 1 | ~1050 | low | 1100 with hints, needed the cycle-decomposition idea |
 | [bitmasks](bitmasks/) | 1 | ~1050 | low | 1100 with hints, picked AND where OR was needed |
-| [two_pointers](two_pointers/) | 3 | ~1300 | medium | 1300 in 35 min (only block was a misread), 1200 window idea solo in ~37 min with vague hints on a bug, 1300 window solo with one tiny hint |
+| [two_pointers](two_pointers/) | 4 | ~1300 | medium | 1300 in 35 min (only block was a misread), 1200 window idea solo in ~37 min with vague hints on a bug, 1300 window solo with one tiny hint, 1400 with two hints on the idea (sort and the boundary test were solo) |
 | [constructive](constructive/) | 2 | ~1200 | low | 1100 solo, construction found fast, missed the n=2 edge case; 1400 bitwise construction where the general case came alone and the power-of-two edge cases needed about five nudges |
 | [dp](dp/) | 3 | ~1250 | low | one 1200 with several hints, then a 1300 fully solo in about 33 min (track the max and the min state), then a 1300 where the O(n^2) dp came alone and one hint turned it into O(n) |
 | [trees](trees/) | 0 | ? | none | |
@@ -95,3 +95,4 @@ arguments in the wrong order. Most solves still have no time recorded.
 | 2026-11-25 | [2033C Sakurako's Field Trip](https://codeforces.com/problemset/problem/2033/C) | 1400 | greedy | not recorded (two days) | not solved, retired after many hints and the full solution; not submitted | the pair structure and the greedy shape came alone; the block was the decision rule (compare pair i with the settled pair outside it, not the undecided pair inside) and trusting the greedy: a choice is safe when it takes nothing away from later choices, here because only same-way vs opposite-way matters between neighbouring pairs |
 | 2026-11-25 | [2035C Alya and Permutation](https://codeforces.com/problemset/problem/2035/C) | 1400 | constructive | not recorded | accepted, general case found alone, about 5 nudges on the edge cases | only the last few positions matter, put everything else in any order; `&` binds looser than `==`, so write `(n & (n-1)) == 0`; the special n (a power of two, a power of two plus one) need their own tail, and a checker that replays the output beats diff when any answer is accepted |
 | 2026-11-26 | [2033E Sakurako, Kosuke, and the Permutation](https://codeforces.com/problemset/problem/2033/E) | 1400 | graphs (permutation cycles) | not recorded | accepted, 3 small hints on the idea, 2 nudges on C++ slips | follow i -> p_i and a permutation falls apart into circles; a swap inside a circle is two positions trading arrows, which snips off a piece, so a circle of length L costs (L - 1) / 2; when stuck on a permutation, draw the arrows for a sample |
+| 2026-12-07 | [2032C Trinity](https://codeforces.com/problemset/problem/2032/C) | 1400 | two_pointers | not recorded | accepted, 2 hints on the idea | sort, then only smallest two vs largest matters; think about the block you keep, not the ends you change: it is one stretch of the sorted array and can start anywhere (not around the median), so try every start i and lower_bound(a[i] + a[i+1]) gives its end |

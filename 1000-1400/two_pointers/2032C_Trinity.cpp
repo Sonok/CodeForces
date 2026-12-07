@@ -91,8 +91,14 @@ using pll = pair<long long,long long>;
 const ll INF = (ll)1e18;
 const int MOD = 1e9 + 7;
 
-void solve() {
-    // write solution here
+
+
+double findMedianSorted(const vector<int>& v) {
+	size_t n = v.size();
+	if (n % 2) {
+		return v[n / 2];
+	}
+	return (v[(n-1) / 2] + v[n / 2]) / 2.0;
 }
 
 int main() {
@@ -102,7 +108,22 @@ int main() {
     int t = 1;
     cin >> t;          // comment this if single test case
     while (t--) {
-        solve();
+		int n; cin >> n;
+        vector<int> a(n);
+		for(int i = 0; i < n; i++) cin >> a[i];
+
+		sort(a.begin(), a.end());
+		int count = n;
+		
+		for (int i = 0; i < n-1; i++) {
+			int max_val = a[i] + a[i+1];
+			int max_index = lower_bound(a.begin(), a.end(), max_val) - a.begin();
+			// max_index to n-1 is invalud and so it 0 to i-1
+			// i to max_index - 1 
+
+			count = min(count, n - max_index + i);
+		}
+		cout << count << "\n";
     }
     return 0;
 }
