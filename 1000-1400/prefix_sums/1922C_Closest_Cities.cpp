@@ -115,9 +115,6 @@ using pll = pair<long long,long long>;
 const ll INF = (ll)1e18;
 const int MOD = 1e9 + 7;
 
-void solve() {
-    // write solution here
-}
 
 int main() {
     ios::sync_with_stdio(false);  // disconnect c++ streams and C stdio
@@ -126,7 +123,46 @@ int main() {
     int t = 1;
     cin >> t;          // comment this if single test case
     while (t--) {
-        solve();
+        int n; cin >> n;
+		vector<int> a(n);
+		for(int i = 0; i < n; i++) cin >> a[i];
+		int m; cin >> m;
+
+		// at most 1e9 to go from one to other |a_i - a_j|
+
+		vector<int> prefix(n, 0);
+		prefix[1] = 1;
+
+		for (int i = 2; i < n; i++) {
+			if (a[i] - a[i-1] < a[i-1] - a[i-2]) {
+				prefix[i] = prefix[i-1] + 1;
+			} else {
+				prefix[i] = prefix[i-1] + a[i] - a[i-1];
+			}
+		}
+
+		vector<int> suffix(n, 0);
+		suffix[n-2] = 1;
+
+		for (int i = n-3; i >= 0; i--) {
+			if (a[i+1] - a[i] < a[i+2] - a[i+1]) {
+				suffix[i] = suffix[i+1] + 1;
+			} else {
+				suffix[i] = suffix[i+1] + a[i+1] - a[i];
+			}
+		}
+
+		while (m--) {
+			int i, j;
+			cin >> i >> j;
+			i--; j--;
+			if (i < j) {
+				cout << prefix[j] - prefix[i] << "\n";
+			} else {
+				cout <<	suffix[j] - suffix[i] << "\n";
+			}
+		}
+
     }
     return 0;
 }

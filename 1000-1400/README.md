@@ -1,7 +1,7 @@
 # 1000 -> 1400
 
 Goal: 1400 by 2026-12-31. Rating at restart (2026-09-30): ~1150.
-Problem count goal: 200 solved on Codeforces (per profile, not file count). **Progress: 124 / 200** as of 2026-12-07.
+Problem count goal: 200 solved on Codeforces (per profile, not file count). **Progress: 125 / 200** as of 2026-12-07.
 `../0-1000/` is the archive. It got me to 1000+, it stays jumbled, we don't look at it.
 
 ## How this works
@@ -26,7 +26,7 @@ Overall rating 1108 after 12 contests (last rated round 2026-11-27; peak 1155).
 | Skill | Solved | Est. | Confidence | Evidence |
 |---|---|---|---|---|
 | [greedy](greedy/) | 7 | ~1200 | low | 1200 and 1000 with hints at 50-60 min, two 1300s with heavy help, a 1200 solo with no hints, a 1400 with four hints, a 1200 observation problem with four hints. Finds the greedy direction alone, needs help when a choice must be postponed |
-| [prefix_sums](prefix_sums/) | 4 | ~1300 | medium | 1300 with hints in 75 min, 1200 solo first try, 1300 solo with no hints in 38 min, 1400 needed about ten hints. Solid at 1300, not yet at 1400 |
+| [prefix_sums](prefix_sums/) | 5 | ~1300 | medium | 1300 with hints in 75 min, 1200 solo first try, 1300 solo with no hints in 38 min, 1400 needed about ten hints, 1300 prefix and suffix idea solo with one nudge on indexing. Solid at 1300, not yet at 1400 |
 | [number_theory](number_theory/) | 7 | ~1250 | medium | 1200 solo (residue pairs), 1200 with a direction hint (reverse processing), 1300 idea solo in ~55 min with hints only on a floating-point bug, 1400 counting problem with five small hints, 1200 divisor brute force solo with nudges on three slips, 1400 counting problem solo with no idea hints, 1200 digit-sum problem solo |
 | [binary_search](binary_search/) | 3 | ~1150 | low | 1100 solo, idea immediate, lost the rest to double vs long long; 1400 idea solo with hints on bugs; 1200 idea solo (lower_bound on sorted positions), three vague hints on slips |
 | [graphs](graphs/) | 2 | ~1200 | low | 1200 BFS with vague hints; 1400 permutation-cycle problem where the cost formula came alone after two nudges (draw the cycle, try one swap), code written alone |
@@ -96,3 +96,4 @@ arguments in the wrong order. Most solves still have no time recorded.
 | 2026-11-25 | [2035C Alya and Permutation](https://codeforces.com/problemset/problem/2035/C) | 1400 | constructive | not recorded | accepted, general case found alone, about 5 nudges on the edge cases | only the last few positions matter, put everything else in any order; `&` binds looser than `==`, so write `(n & (n-1)) == 0`; the special n (a power of two, a power of two plus one) need their own tail, and a checker that replays the output beats diff when any answer is accepted |
 | 2026-11-26 | [2033E Sakurako, Kosuke, and the Permutation](https://codeforces.com/problemset/problem/2033/E) | 1400 | graphs (permutation cycles) | not recorded | accepted, 3 small hints on the idea, 2 nudges on C++ slips | follow i -> p_i and a permutation falls apart into circles; a swap inside a circle is two positions trading arrows, which snips off a piece, so a circle of length L costs (L - 1) / 2; when stuck on a permutation, draw the arrows for a sample |
 | 2026-12-07 | [2032C Trinity](https://codeforces.com/problemset/problem/2032/C) | 1400 | two_pointers | not recorded | accepted, 2 hints on the idea | sort, then only smallest two vs largest matters; think about the block you keep, not the ends you change: it is one stretch of the sorted array and can start anywhere (not around the median), so try every start i and lower_bound(a[i] + a[i+1]) gives its end |
+| 2026-12-07 | [1922C Closest Cities](https://codeforces.com/problemset/problem/1922/C) | 1300 | prefix_sums | not recorded | accepted, idea found alone, 1 nudge on indexing | walking each query step by step has the right costs but is O(n) per query; the cost of a step depends only on the step, so add them up once left to right and once right to left and answer with a subtraction; queries are 1-indexed, the array is not |

@@ -2,7 +2,7 @@
 
 | Rating | Peak | Rated contests | Problems solved |
 |:---:|:---:|:---:|:---:|
-| **1108** | 1155 | 12 | **124** / 200 |
+| **1108** | 1155 | 12 | **125** / 200 |
 
 One timed problem a day, and a Div 3 when there is one. The working goal is solving Div 2 A–C.
 
@@ -12,7 +12,7 @@ One timed problem a day, and a Div 3 when there is one. The working goal is solv
 
 ![Solutions written over time and per month](stats/progress.png)
 
-131 solution files in a year. January, February and November were the big months. August was the break.
+132 solution files in a year. January, February and November were the big months. August was the break.
 
 ## Strengths and weaknesses
 
@@ -26,15 +26,15 @@ One timed problem a day, and a Div 3 when there is one. The working goal is solv
 |---|:---:|:---:|:---:|
 | [greedy](1000-1400/greedy/) | 8 | 1 | ~1200 |
 | [number theory](1000-1400/number_theory/) | 7 | 5 | ~1250 |
+| [prefix sums](1000-1400/prefix_sums/) | 5 | 3 | ~1300 |
 | [two pointers](1000-1400/two_pointers/) | 4 | 3 | ~1300 |
-| [prefix sums](1000-1400/prefix_sums/) | 4 | 2 | ~1300 |
 | [binary search](1000-1400/binary_search/) | 3 | 3 | ~1150 |
 | [dp](1000-1400/dp/) | 3 | 1 | ~1250 |
 | [constructive](1000-1400/constructive/) | 2 | 1 | ~1200 |
 | [graphs](1000-1400/graphs/) | 2 | 0 | ~1200 |
 | [bitmasks](1000-1400/bitmasks/), [dsu](1000-1400/dsu/), [strings](1000-1400/strings/) | 1 each | 0 | ~1050 |
 
-Counts are the 36 problems logged since 30 Sep 2026. The full log with a lesson per problem is in [1000-1400/README.md](1000-1400/README.md).
+Counts are the 37 problems logged since 30 Sep 2026. The full log with a lesson per problem is in [1000-1400/README.md](1000-1400/README.md).
 
 ## Contests
 
