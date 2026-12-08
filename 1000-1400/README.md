@@ -1,7 +1,7 @@
 # 1000 -> 1400
 
 Goal: 1400 by 2026-12-31. Rating at restart (2026-09-30): ~1150.
-Problem count goal: 200 solved on Codeforces (per profile, not file count). **Progress: 125 / 200** as of 2026-12-07.
+Problem count goal: 200 solved on Codeforces (per profile, not file count). **Progress: 128 / 200** as of 2026-12-07 (includes A-C of Round 1138).
 `../0-1000/` is the archive. It got me to 1000+, it stays jumbled, we don't look at it.
 
 ## How this works

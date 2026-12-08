@@ -2,7 +2,7 @@
 
 | Rating | Peak | Rated contests | Problems solved |
 |:---:|:---:|:---:|:---:|
-| **1108** | 1155 | 12 | **125** / 200 |
+| **1108** | 1155 | 12 | **128** / 200 |
 
 One timed problem a day, and a Div 3 when there is one. The working goal is solving Div 2 A–C.
 
@@ -42,7 +42,7 @@ Counts are the 37 problems logged since 30 Sep 2026. The full log with a lesson 
 
 | # | Contest | Date | Rank | Solved | Change | Rating |
 |---|---|---|---|---|---|---|
-| 12 | Codeforces Round 1138 (Div. 3) | 2026-11-27 | ? | ? | -2 | 1108 |
+| 12 | Codeforces Round 1138 (Div. 3) | 2026-11-27 | 4721 | 3 | -2 | 1108 |
 | 11 | Codeforces Round 1108 (Div. 2) | 2026-07-12 | 9291 | 2 | -45 | 1110 |
 | 10 | Codeforces Round 1096 (Div. 3) | 2026-04-30 | 3977 | 4 | +41 | 1155 |
 | 9 | Educational Codeforces Round 189 (Rated for Div. 2) | 2026-04-21 | 8355 | 2 | -41 | 1114 |
