@@ -36,3 +36,4 @@ date,id,name,rating,skill,help,solved,count_after,time,result
 2026-11-26,2033E,"Sakurako, Kosuke, and the Permutation",1400,graphs,hints,1,123,not recorded,"accepted, 3 small hints on the idea, 2 nudges on C++ slips"
 2026-12-07,2032C,Trinity,1400,two_pointers,hints,1,124,not recorded,"accepted, 2 hints on the idea"
 2026-12-07,1922C,Closest Cities,1300,prefix_sums,alone,1,125,not recorded,"accepted, idea found alone, 1 nudge on indexing"
+2026-12-10,2031C,Penchick and BBQ Buns,1300,constructive,hints,0,128,not recorded (two sessions),"not solved, retired after about 7 hints; solution not seen, not submitted"

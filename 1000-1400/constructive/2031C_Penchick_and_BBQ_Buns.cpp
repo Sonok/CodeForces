@@ -82,9 +82,15 @@ using pll = pair<long long,long long>;
 const ll INF = (ll)1e18;
 const int MOD = 1e9 + 7;
 
-void solve() {
-    // write solution here
-}
+
+// n = 1 - 1 
+// n = 2 - 1 1 
+// n = 3 - does not exist
+// n = 4 - 1 1 2 2
+// n = 5 - 1 1 2 2 5
+
+// what if n is odd? distance between i 
+// n = 7 - 1 1 2 2 5 6 6
 
 int main() {
     ios::sync_with_stdio(false);  // disconnect c++ streams and C stdio
@@ -93,7 +99,27 @@ int main() {
     int t = 1;
     cin >> t;          // comment this if single test case
     while (t--) {
-        solve();
+        int n; cin >> n;
+		if (n == 1) {
+			cout << "1\n";
+		}
+		else if (n == 2) {
+			cout << "1 1\n";
+		}
+		else if (n == 3) {
+			cout << "-1\n";
+		}
+		if(n < 4) continue;
+
+		if (n%2 == 0) {
+			for (int i = 1; i <= n / 2; i++) {
+				cout << i << " " << i << " ";
+			}
+			cout << "\n";
+			continue;
+		}
+
+		cout << "-1\n";
     }
     return 0;
 }
